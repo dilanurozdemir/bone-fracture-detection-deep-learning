@@ -29,7 +29,7 @@ Modelin karar verirken röntgenlerin hangi bölgelerine odaklandığını göste
 
 ## 5. Proje Klasör Yapısı
 
-```text
+```
 bone-fracture-detection-deep-learning/
 ├── README.md
 ├── requirements.txt
@@ -44,7 +44,7 @@ bone-fracture-detection-deep-learning/
 ├── models/             # Eğitilmiş model ağırlıkları (.pth) -> Drive bağlantısı
 ├── results/            # Tüm eğitim eğrileri, Confusion Matrix ve Grad-CAM çıktıları
 └── report/             # Final raporu (.pdf) ve sunum (.pptx)
-
+```
 ## 6. Büyük Dosyalar (Model Ağırlıkları ve Veri Seti)
 GitHub dosya boyutu sınırı nedeniyle `.pth` ağırlık dosyaları ve ham veri seti harici bağlantılar üzerinden paylaşılmaktadır:
 - **Eğitilmiş Model Ağırlıkları (`models/`):** [BURAYA GOOGLE DRIVE LİNKİNİ EKLE]
