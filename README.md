@@ -44,3 +44,24 @@ bone-fracture-detection-deep-learning/
 ├── models/             # Eğitilmiş model ağırlıkları (.pth) -> Drive bağlantısı
 ├── results/            # Tüm eğitim eğrileri, Confusion Matrix ve Grad-CAM çıktıları
 └── report/             # Final raporu (.pdf) ve sunum (.pptx)
+
+## 6. Büyük Dosyalar (Model Ağırlıkları ve Veri Seti)
+GitHub dosya boyutu sınırı nedeniyle `.pth` ağırlık dosyaları ve ham veri seti harici bağlantılar üzerinden paylaşılmaktadır:
+- **Eğitilmiş Model Ağırlıkları (`models/`):** [BURAYA GOOGLE DRIVE LİNKİNİ EKLE]
+- **Veri Seti (Bone Fracture Binary Classification):** [BURAYA VERİ SETİ LİNKİNİ EKLE]
+
+## 7. Tekrarlanabilirlik ve Ortam Bilgileri
+- **Python Sürümü:** 3.10+
+- **Framework:** PyTorch / Torchvision
+- **Donanım / GPU:** Google Colab Tesla T4 GPU
+- **Random Seed:** `42` (`random`, `numpy`, `torch`, `cudnn.deterministic = True`)
+- **Temel Hiperparametreler:** `BCEWithLogitsLoss`, `Adam (weight_decay=1e-4)`, `Batch Size: 32`, `LR: 1e-3` (Transfer Learning) / `1e-4` (Fine-Tuning)
+
+## 8. Kurulum ve Çalıştırma
+```bash
+git clone [https://github.com/dilanurozdemir/bone-fracture-detection-deep-learning.git](https://github.com/dilanurozdemir/bone-fracture-detection-deep-learning.git)
+cd bone-fracture-detection-deep-learning
+pip install -r requirements.txt
+python src/train.py
+```
+Alternatif olarak `notebooks/` klasöründeki `.ipynb` dosyasını doğrudan Google Colab üzerinde çalıştırabilirsiniz.
