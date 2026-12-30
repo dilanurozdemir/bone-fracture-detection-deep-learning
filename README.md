@@ -13,7 +13,7 @@ Dilanur Özdemir — Atatürk Üniversitesi, Yapay Zekâ ve Veri Mühendisliği,
 - [Kayıtlı sonuçlar](results/)
 - [Raporlar](report/)
 
-## Hocanın projeyi çalıştırması
+## Projenin çalıştırılması
 Python 3.13 ortamı önerilir. Orijinal deney: Tesla T4, CUDA 13.0, seed 42. PyTorch CUDA kurulumu için https://pytorch.org/get-started/locally/ adresindeki uygun komutu kullanın. requirements.txt notebook'ta kayıtlı sürümlere dayanır; platforma uygun paket bulunabilirliği ayrıca kontrol edilmelidir.
 
 ```bash
