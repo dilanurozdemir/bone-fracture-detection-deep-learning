@@ -40,6 +40,6 @@ python -m src.train --data data/dataset --experiment ablation
 Windows veya bellek sorunlarında `--workers 0` kullanılabilir. Yeniden eğitim eski ağırlıkların üzerine yazmaz. Notebook Colab'da açılabilir; Drive bağlandıktan sonra Adım 2 ve 4'teki BASE_PATH ve manuel örnek yolları kendi ortamınıza göre düzenlenmelidir. Kayıtlı çıktıları incelemek için yeniden eğitim gerekmez.
 
 ## Deney koşulları ve sonuçlar
-Adam, BCEWithLogitsLoss, batch 32, learning rate 0.001, weight decay 0.0001, 10 epoch; fine-tuning 5 epoch ve lr 0.0001. En düşük doğrulama kaybı checkpoint'i seçilir. Simple CNN %84,82; ResNet-50 %92,38; ResNet-18 %93,32; DenseNet-121 %94,14; DenseNet-169 %95,59; ResNet-50 FT %99,37; DenseNet-121 FT %99,75 test doğruluğu (orijinal notebook).
+Adam, BCEWithLogitsLoss, batch 32, learning rate 0.001, weight decay 0.0001, 10 epoch; fine-tuning 5 epoch ve lr 0.0001. En düşük doğrulama kaybı checkpoint'i seçilir. Simple CNN %84,82; ResNet-50 %92,38; ResNet-18 %93,32; DenseNet-121 %94,14; DenseNet-169 %95,59; ResNet-50 FT %99,37; DenseNet-121 FT %99,75 test doğruluğu.
 ## Sınırlılıklar
 Dosya tarama sırası ve RNG akışı farklı ortamda değişebilir; orijinal bölümlerin birebir yeniden üretimi garanti edilmez. Benzer görüntülerin farklı kümelerde bulunması olasıdır. Grad-CAM kutuları yaklaşık aktivasyon bölgeleridir, gerçek kutu etiketleri yoktur. Modüler komutlar orijinal notebook'tan uyarlanmıştır; eğitim tekrar çalıştırılmamıştır. Hata analizi ve tüm özgün karşılaştırma grafikleri notebook'ta korunur.
