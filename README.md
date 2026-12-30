@@ -1,5 +1,5 @@
 # Röntgen Görüntülerinden Kemik Kırığı Tespiti ve Bölgesel Lokalizasyonu
-Dilanur Özdemir — Atatürk Üniversitesi, Yapay Zekâ ve Veri Mühendisliği, Derin Öğrenme Dersi.
+Dilanur Özdemir — Atatürk Üniversitesi, Yapay Zekâ ve Veri Mühendisliği, Derin Öğrenmeye Giriş Dersi
 
 ## Proje
 10.581 görüntü, %70/%15/%15 tabakalı bölümleme, Simple CNN ve dört ImageNet mimarisi, iki fine-tuning deneyi, hiperparametre ve ablation deneyleri, Grad-CAM. Klinik kullanım için doğrulanmamıştır.
