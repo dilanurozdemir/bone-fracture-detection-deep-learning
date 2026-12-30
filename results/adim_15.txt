@@ -1,0 +1,126 @@
+
+============================================================
+EXPERIMENT: Baseline
+============================================================
+
+--> Baseline Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.4487 Acc: 0.7895 | Val Loss: 0.3714 Acc: 0.8387
+Epoch 02/05 | Train Loss: 0.3065 Acc: 0.8743 | Val Loss: 0.3016 Acc: 0.8784
+Epoch 03/05 | Train Loss: 0.2660 Acc: 0.8866 | Val Loss: 0.2756 Acc: 0.8960
+Epoch 04/05 | Train Loss: 0.2239 Acc: 0.9116 | Val Loss: 0.3241 Acc: 0.9036
+Epoch 05/05 | Train Loss: 0.2131 Acc: 0.9141 | Val Loss: 0.3127 Acc: 0.8973
+
+Validation Results:
+Accuracy: 0.896
+Precision: 0.8883
+Recall: 0.9009
+F1-Score: 0.8946
+ROC-AUC: 0.9626
+
+============================================================
+EXPERIMENT: LR = 0.0001
+============================================================
+
+--> LR = 0.0001 Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.6166 Acc: 0.6967 | Val Loss: 0.5556 Acc: 0.7606
+Epoch 02/05 | Train Loss: 0.4836 Acc: 0.7991 | Val Loss: 0.4811 Acc: 0.7839
+Epoch 03/05 | Train Loss: 0.4143 Acc: 0.8281 | Val Loss: 0.4291 Acc: 0.8229
+Epoch 04/05 | Train Loss: 0.3695 Acc: 0.8494 | Val Loss: 0.4024 Acc: 0.8299
+Epoch 05/05 | Train Loss: 0.3418 Acc: 0.8616 | Val Loss: 0.3496 Acc: 0.8620
+
+Validation Results:
+Accuracy: 0.862
+Precision: 0.8479
+Recall: 0.8752
+F1-Score: 0.8613
+ROC-AUC: 0.943
+
+============================================================
+EXPERIMENT: LR = 0.00001
+============================================================
+
+--> LR = 0.00001 Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.6872 Acc: 0.5573 | Val Loss: 0.6824 Acc: 0.5992
+Epoch 02/05 | Train Loss: 0.6730 Acc: 0.6583 | Val Loss: 0.6699 Acc: 0.6534
+Epoch 03/05 | Train Loss: 0.6543 Acc: 0.7162 | Val Loss: 0.6542 Acc: 0.7272
+Epoch 04/05 | Train Loss: 0.6332 Acc: 0.7495 | Val Loss: 0.6402 Acc: 0.7505
+Epoch 05/05 | Train Loss: 0.6151 Acc: 0.7561 | Val Loss: 0.6148 Acc: 0.7643
+
+Validation Results:
+Accuracy: 0.7643
+Precision: 0.8183
+Recall: 0.6667
+F1-Score: 0.7348
+ROC-AUC: 0.8529
+
+============================================================
+EXPERIMENT: Dropout = 0.2
+============================================================
+
+--> Dropout = 0.2 Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.4260 Acc: 0.8057 | Val Loss: 0.3557 Acc: 0.8444
+Epoch 02/05 | Train Loss: 0.2908 Acc: 0.8802 | Val Loss: 0.3199 Acc: 0.8645
+Epoch 03/05 | Train Loss: 0.2540 Acc: 0.8931 | Val Loss: 0.2689 Acc: 0.9004
+Epoch 04/05 | Train Loss: 0.2100 Acc: 0.9194 | Val Loss: 0.3166 Acc: 0.9061
+Epoch 05/05 | Train Loss: 0.2049 Acc: 0.9174 | Val Loss: 0.4075 Acc: 0.8670
+
+Validation Results:
+Accuracy: 0.9004
+Precision: 0.8724
+Recall: 0.9331
+F1-Score: 0.9017
+ROC-AUC: 0.9651
+
+============================================================
+EXPERIMENT: Dropout = 0.5
+============================================================
+
+--> Dropout = 0.5 Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.4589 Acc: 0.7876 | Val Loss: 0.3779 Acc: 0.8273
+Epoch 02/05 | Train Loss: 0.3193 Acc: 0.8673 | Val Loss: 0.3115 Acc: 0.8727
+Epoch 03/05 | Train Loss: 0.2765 Acc: 0.8812 | Val Loss: 0.2826 Acc: 0.8897
+Epoch 04/05 | Train Loss: 0.2326 Acc: 0.9070 | Val Loss: 0.2863 Acc: 0.9030
+Epoch 05/05 | Train Loss: 0.2281 Acc: 0.9083 | Val Loss: 0.2296 Acc: 0.9118
+
+Validation Results:
+Accuracy: 0.9118
+Precision: 0.9544
+Recall: 0.861
+F1-Score: 0.9053
+ROC-AUC: 0.9731
+
+============================================================
+EXPERIMENT: Batch Size = 16
+============================================================
+
+--> Batch Size = 16 Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.4732 Acc: 0.7756 | Val Loss: 0.3952 Acc: 0.8217
+Epoch 02/05 | Train Loss: 0.3271 Acc: 0.8629 | Val Loss: 0.3240 Acc: 0.8507
+Epoch 03/05 | Train Loss: 0.2671 Acc: 0.8914 | Val Loss: 0.2820 Acc: 0.8790
+Epoch 04/05 | Train Loss: 0.2501 Acc: 0.8985 | Val Loss: 0.2682 Acc: 0.8904
+Epoch 05/05 | Train Loss: 0.2322 Acc: 0.9082 | Val Loss: 0.2017 Acc: 0.9193
+
+Validation Results:
+Accuracy: 0.9193
+Precision: 0.9123
+Recall: 0.9241
+F1-Score: 0.9182
+ROC-AUC: 0.9789
+
+============================================================
+EXPERIMENT: Batch Size = 64
+============================================================
+
+--> Batch Size = 64 Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.4762 Acc: 0.7730 | Val Loss: 0.4075 Acc: 0.8223
+Epoch 02/05 | Train Loss: 0.3080 Acc: 0.8736 | Val Loss: 0.3117 Acc: 0.8752
+Epoch 03/05 | Train Loss: 0.2588 Acc: 0.8972 | Val Loss: 0.2752 Acc: 0.8929
+Epoch 04/05 | Train Loss: 0.2390 Acc: 0.9032 | Val Loss: 0.2824 Acc: 0.8834
+Epoch 05/05 | Train Loss: 0.2315 Acc: 0.9067 | Val Loss: 0.2464 Acc: 0.8897
+
+Validation Results:
+Accuracy: 0.8897
+Precision: 0.8374
+Recall: 0.9614
+F1-Score: 0.8951
+ROC-AUC: 0.9763

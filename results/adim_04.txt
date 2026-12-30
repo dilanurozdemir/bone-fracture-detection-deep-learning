@@ -1,0 +1,3 @@
+Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount("/content/drive", force_remount=True).
+Gerçek Sınıflarımız: ['fractured', 'not fractured']
+Ham Klasör Sayıları -> Eğitim: 9246, Doğrulama: 829, Test: 506

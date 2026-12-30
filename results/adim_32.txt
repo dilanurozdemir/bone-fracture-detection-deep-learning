@@ -1,0 +1,8 @@
+
+================================================================================
+ABLATION STUDY - VALIDATION RESULTS
+================================================================================
+          Experiment  Augmentation  Dropout  Accuracy  Precision  Recall  F1-Score  ROC-AUC  Best Val Loss  Accuracy Change (pp)  F1 Change (pp)  AUC Change (pp)
+ Reference ResNet-50          True      0.4    0.9389     0.9632  0.9099    0.9358   0.9843         0.1720                0.0000          0.0000           0.0000
+Without Augmentation         False      0.4    0.9830     0.9845  0.9807    0.9826   0.9979         0.0537                4.4108          4.6788           1.3668
+     Without Dropout          True      0.0    0.9452     0.9423  0.9459    0.9441   0.9858         0.1646                0.6301          0.8319           0.1519

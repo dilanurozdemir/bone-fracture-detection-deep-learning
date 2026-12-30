@@ -1,0 +1,14 @@
+
+--> ResNet50_FineTuned Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.2349 Acc: 0.8997 | Val Loss: 0.0448 Acc: 0.9874
+Epoch 02/05 | Train Loss: 0.0374 Acc: 0.9878 | Val Loss: 0.0257 Acc: 0.9918
+Epoch 03/05 | Train Loss: 0.0255 Acc: 0.9907 | Val Loss: 0.0273 Acc: 0.9899
+Epoch 04/05 | Train Loss: 0.0201 Acc: 0.9928 | Val Loss: 0.0175 Acc: 0.9943
+Epoch 05/05 | Train Loss: 0.0125 Acc: 0.9950 | Val Loss: 0.0178 Acc: 0.9937
+
+--> DenseNet121_FineTuned Eğitimi Başlatıldı...
+Epoch 01/05 | Train Loss: 0.2750 Acc: 0.8871 | Val Loss: 0.0582 Acc: 0.9824
+Epoch 02/05 | Train Loss: 0.0543 Acc: 0.9835 | Val Loss: 0.0373 Acc: 0.9912
+Epoch 03/05 | Train Loss: 0.0229 Acc: 0.9935 | Val Loss: 0.0430 Acc: 0.9893
+Epoch 04/05 | Train Loss: 0.0190 Acc: 0.9930 | Val Loss: 0.0334 Acc: 0.9893
+Epoch 05/05 | Train Loss: 0.0191 Acc: 0.9927 | Val Loss: 0.0269 Acc: 0.9937

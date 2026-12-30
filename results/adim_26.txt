@@ -1,0 +1,2 @@
+--> Kaydedildi: resnet_50_81-rotated2-rotated2-rotated3_(1)_gradcam.png | Tahmin: not fractured (Olasılık: 52.61%)
+--> Kaydedildi: resnet_50_1-rotated1-rotated2_gradcam.png | Tahmin: not fractured (Olasılık: 86.50%)

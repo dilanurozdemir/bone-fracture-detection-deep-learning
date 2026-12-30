@@ -1,0 +1,42 @@
+Downloading: "https://download.pytorch.org/models/densenet121-a639ec97.pth" to /root/.cache/torch/hub/checkpoints/densenet121-a639ec97.pth
+100%|██████████| 30.8M/30.8M [00:00<00:00, 136MB/s]
+
+--> DenseNet121_Transfer Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.5193 Acc: 0.7378 | Val Loss: 0.4410 Acc: 0.7984
+Epoch 02/10 | Train Loss: 0.3923 Acc: 0.8260 | Val Loss: 0.4086 Acc: 0.8179
+Epoch 03/10 | Train Loss: 0.3516 Acc: 0.8451 | Val Loss: 0.4042 Acc: 0.8223
+Epoch 04/10 | Train Loss: 0.3177 Acc: 0.8621 | Val Loss: 0.3314 Acc: 0.8652
+Epoch 05/10 | Train Loss: 0.2853 Acc: 0.8767 | Val Loss: 0.2852 Acc: 0.8733
+Epoch 06/10 | Train Loss: 0.2600 Acc: 0.8913 | Val Loss: 0.2787 Acc: 0.8847
+Epoch 07/10 | Train Loss: 0.2480 Acc: 0.8951 | Val Loss: 0.2522 Acc: 0.9099
+Epoch 08/10 | Train Loss: 0.2144 Acc: 0.9130 | Val Loss: 0.2067 Acc: 0.9250
+Epoch 09/10 | Train Loss: 0.2009 Acc: 0.9191 | Val Loss: 0.1738 Acc: 0.9370
+Epoch 10/10 | Train Loss: 0.1886 Acc: 0.9238 | Val Loss: 0.1594 Acc: 0.9471
+Downloading: "https://download.pytorch.org/models/resnet18-f37072fd.pth" to /root/.cache/torch/hub/checkpoints/resnet18-f37072fd.pth
+100%|██████████| 44.7M/44.7M [00:00<00:00, 114MB/s]
+
+--> ResNet18_Transfer Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.5129 Acc: 0.7480 | Val Loss: 0.4298 Acc: 0.8129
+Epoch 02/10 | Train Loss: 0.3991 Acc: 0.8208 | Val Loss: 0.3537 Acc: 0.8437
+Epoch 03/10 | Train Loss: 0.3545 Acc: 0.8438 | Val Loss: 0.3173 Acc: 0.8658
+Epoch 04/10 | Train Loss: 0.3348 Acc: 0.8536 | Val Loss: 0.3348 Acc: 0.8589
+Epoch 05/10 | Train Loss: 0.2995 Acc: 0.8713 | Val Loss: 0.2613 Acc: 0.9017
+Epoch 06/10 | Train Loss: 0.2798 Acc: 0.8828 | Val Loss: 0.2620 Acc: 0.8954
+Epoch 07/10 | Train Loss: 0.2511 Acc: 0.8940 | Val Loss: 0.2208 Acc: 0.9263
+Epoch 08/10 | Train Loss: 0.2299 Acc: 0.9039 | Val Loss: 0.1892 Acc: 0.9288
+Epoch 09/10 | Train Loss: 0.2085 Acc: 0.9170 | Val Loss: 0.2046 Acc: 0.9130
+Epoch 10/10 | Train Loss: 0.1929 Acc: 0.9230 | Val Loss: 0.1653 Acc: 0.9408
+Downloading: "https://download.pytorch.org/models/densenet169-b2777c0a.pth" to /root/.cache/torch/hub/checkpoints/densenet169-b2777c0a.pth
+100%|██████████| 54.7M/54.7M [00:00<00:00, 156MB/s]
+
+--> DenseNet169_Transfer Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.4639 Acc: 0.7787 | Val Loss: 0.3591 Acc: 0.8374
+Epoch 02/10 | Train Loss: 0.3414 Acc: 0.8532 | Val Loss: 0.2991 Acc: 0.8752
+Epoch 03/10 | Train Loss: 0.3023 Acc: 0.8682 | Val Loss: 0.2950 Acc: 0.8658
+Epoch 04/10 | Train Loss: 0.2671 Acc: 0.8913 | Val Loss: 0.2492 Acc: 0.8929
+Epoch 05/10 | Train Loss: 0.2407 Acc: 0.8990 | Val Loss: 0.2204 Acc: 0.9080
+Epoch 06/10 | Train Loss: 0.2253 Acc: 0.9076 | Val Loss: 0.1920 Acc: 0.9275
+Epoch 07/10 | Train Loss: 0.2082 Acc: 0.9156 | Val Loss: 0.1812 Acc: 0.9263
+Epoch 08/10 | Train Loss: 0.1978 Acc: 0.9193 | Val Loss: 0.1556 Acc: 0.9433
+Epoch 09/10 | Train Loss: 0.1759 Acc: 0.9314 | Val Loss: 0.1515 Acc: 0.9439
+Epoch 10/10 | Train Loss: 0.1712 Acc: 0.9372 | Val Loss: 0.1226 Acc: 0.9553

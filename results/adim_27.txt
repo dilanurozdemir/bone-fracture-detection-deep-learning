@@ -1,0 +1,12 @@
+--> Güncel test kümesinden doğrulanmış görsellerle Grad-CAM analizi hazırlanıyor...
+--> Toplam 10 adet güncel test görseli ResNet-50 ile analiz ediliyor...
+--> Analiz 1 kaydedildi: resnet50_analiz_guncel_1.png
+--> Analiz 2 kaydedildi: resnet50_analiz_guncel_2.png
+--> Analiz 3 kaydedildi: resnet50_analiz_guncel_3.png
+--> Analiz 4 kaydedildi: resnet50_analiz_guncel_4.png
+--> Analiz 5 kaydedildi: resnet50_analiz_guncel_5.png
+--> Analiz 6 kaydedildi: resnet50_analiz_guncel_6.png
+--> Analiz 7 kaydedildi: resnet50_analiz_guncel_7.png
+--> Analiz 8 kaydedildi: resnet50_analiz_guncel_8.png
+--> Analiz 9 kaydedildi: resnet50_analiz_guncel_9.png
+--> Analiz 10 kaydedildi: resnet50_analiz_guncel_10.png

@@ -1,0 +1,15 @@
+Python Version: 3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]
+PyTorch Version: 2.14.1+cu130
+Torchvision Version: 0.29.1+cu130
+NumPy Version: 2.4.6
+Pandas Version: 2.2.3
+Scikit-learn Version: 1.6.1
+Matplotlib Version: 3.10.0
+Seaborn Version: 0.13.2
+Pillow Version: 13.0.0
+OpenCV Version: 4.14.0
+Operating System: Linux-6.6.159+-x86_64-with-glibc2.39
+Device: cuda:0
+Random Seed: 42
+GPU: Tesla T4
+CUDA Version: 13.0

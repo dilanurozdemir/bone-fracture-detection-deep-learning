@@ -1,0 +1,75 @@
+
+=================================================================
+ABLATION EXPERIMENT: Reference ResNet-50
+=================================================================
+
+--> Reference ResNet-50 Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.4517 Acc: 0.7904 | Val Loss: 0.3880 Acc: 0.8198
+Epoch 02/10 | Train Loss: 0.3080 Acc: 0.8728 | Val Loss: 0.3090 Acc: 0.8727
+Epoch 03/10 | Train Loss: 0.2790 Acc: 0.8839 | Val Loss: 0.3150 Acc: 0.8601
+Epoch 04/10 | Train Loss: 0.2411 Acc: 0.9008 | Val Loss: 0.2604 Acc: 0.9011
+Epoch 05/10 | Train Loss: 0.2197 Acc: 0.9121 | Val Loss: 0.2537 Acc: 0.8935
+Epoch 06/10 | Train Loss: 0.2034 Acc: 0.9160 | Val Loss: 0.2375 Acc: 0.9130
+Epoch 07/10 | Train Loss: 0.1912 Acc: 0.9257 | Val Loss: 0.2500 Acc: 0.8878
+Epoch 08/10 | Train Loss: 0.1780 Acc: 0.9328 | Val Loss: 0.2235 Acc: 0.9137
+Epoch 09/10 | Train Loss: 0.1659 Acc: 0.9333 | Val Loss: 0.1737 Acc: 0.9332
+Epoch 10/10 | Train Loss: 0.1546 Acc: 0.9415 | Val Loss: 0.1720 Acc: 0.9389
+
+VALIDATION RESULTS
+Accuracy  : 0.9389
+Precision : 0.9632
+Recall    : 0.9099
+F1-Score  : 0.9358
+ROC-AUC   : 0.9843
+
+=================================================================
+ABLATION EXPERIMENT: Without Augmentation
+=================================================================
+
+--> Without Augmentation Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.3394 Acc: 0.8551 | Val Loss: 0.2255 Acc: 0.9124
+Epoch 02/10 | Train Loss: 0.1625 Acc: 0.9394 | Val Loss: 0.1725 Acc: 0.9395
+Epoch 03/10 | Train Loss: 0.1270 Acc: 0.9552 | Val Loss: 0.1892 Acc: 0.9256
+Epoch 04/10 | Train Loss: 0.0976 Acc: 0.9681 | Val Loss: 0.1167 Acc: 0.9597
+Epoch 05/10 | Train Loss: 0.0814 Acc: 0.9716 | Val Loss: 0.1113 Acc: 0.9603
+Epoch 06/10 | Train Loss: 0.0912 Acc: 0.9660 | Val Loss: 0.1026 Acc: 0.9635
+Epoch 07/10 | Train Loss: 0.0716 Acc: 0.9729 | Val Loss: 0.1298 Acc: 0.9515
+Epoch 08/10 | Train Loss: 0.0620 Acc: 0.9773 | Val Loss: 0.1062 Acc: 0.9559
+Epoch 09/10 | Train Loss: 0.0666 Acc: 0.9762 | Val Loss: 0.0537 Acc: 0.9830
+Epoch 10/10 | Train Loss: 0.0499 Acc: 0.9824 | Val Loss: 0.0571 Acc: 0.9805
+
+VALIDATION RESULTS
+Accuracy  : 0.9830
+Precision : 0.9845
+Recall    : 0.9807
+F1-Score  : 0.9826
+ROC-AUC   : 0.9979
+
+=================================================================
+ABLATION EXPERIMENT: Without Dropout
+=================================================================
+
+--> Without Dropout Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.4156 Acc: 0.8158 | Val Loss: 0.3832 Acc: 0.8198
+Epoch 02/10 | Train Loss: 0.2808 Acc: 0.8832 | Val Loss: 0.2833 Acc: 0.8859
+Epoch 03/10 | Train Loss: 0.2427 Acc: 0.9032 | Val Loss: 0.3023 Acc: 0.8721
+Epoch 04/10 | Train Loss: 0.2145 Acc: 0.9160 | Val Loss: 0.2484 Acc: 0.9105
+Epoch 05/10 | Train Loss: 0.2021 Acc: 0.9182 | Val Loss: 0.2377 Acc: 0.9055
+Epoch 06/10 | Train Loss: 0.1751 Acc: 0.9338 | Val Loss: 0.2519 Acc: 0.9086
+Epoch 07/10 | Train Loss: 0.1632 Acc: 0.9359 | Val Loss: 0.2322 Acc: 0.9017
+Epoch 08/10 | Train Loss: 0.1562 Acc: 0.9403 | Val Loss: 0.2084 Acc: 0.9181
+Epoch 09/10 | Train Loss: 0.1394 Acc: 0.9479 | Val Loss: 0.1646 Acc: 0.9452
+Epoch 10/10 | Train Loss: 0.1342 Acc: 0.9499 | Val Loss: 0.1967 Acc: 0.9288
+
+VALIDATION RESULTS
+Accuracy  : 0.9452
+Precision : 0.9423
+Recall    : 0.9459
+F1-Score  : 0.9441
+ROC-AUC   : 0.9858
+
+ABLATION STUDY TAMAMLANDI!
+          Experiment  Augmentation  Dropout  Accuracy  Precision  Recall  F1-Score  ROC-AUC  Best Val Loss
+ Reference ResNet-50          True      0.4    0.9389     0.9632  0.9099    0.9358   0.9843         0.1720
+Without Augmentation         False      0.4    0.9830     0.9845  0.9807    0.9826   0.9979         0.0537
+     Without Dropout          True      0.0    0.9452     0.9423  0.9459    0.9441   0.9858         0.1646

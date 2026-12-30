@@ -1,0 +1,26 @@
+
+--> Simple_CNN_Baseline Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.5790 Acc: 0.7204 | Val Loss: 0.7180 Acc: 0.6055
+Epoch 02/10 | Train Loss: 0.5071 Acc: 0.7714 | Val Loss: 0.5991 Acc: 0.6774
+Epoch 03/10 | Train Loss: 0.4971 Acc: 0.7736 | Val Loss: 0.7934 Acc: 0.5696
+Epoch 04/10 | Train Loss: 0.4663 Acc: 0.7903 | Val Loss: 0.4763 Acc: 0.7391
+Epoch 05/10 | Train Loss: 0.4472 Acc: 0.7976 | Val Loss: 0.5116 Acc: 0.7335
+Epoch 06/10 | Train Loss: 0.4376 Acc: 0.8012 | Val Loss: 0.4607 Acc: 0.7757
+Epoch 07/10 | Train Loss: 0.4253 Acc: 0.8088 | Val Loss: 0.8723 Acc: 0.6421
+Epoch 08/10 | Train Loss: 0.3998 Acc: 0.8220 | Val Loss: 0.3660 Acc: 0.8229
+Epoch 09/10 | Train Loss: 0.4000 Acc: 0.8193 | Val Loss: 0.5553 Acc: 0.7013
+Epoch 10/10 | Train Loss: 0.3913 Acc: 0.8277 | Val Loss: 0.5194 Acc: 0.7593
+Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+100%|██████████| 97.8M/97.8M [00:00<00:00, 128MB/s]
+
+--> ResNet50_Transfer Eğitimi Başlatıldı...
+Epoch 01/10 | Train Loss: 0.4553 Acc: 0.7880 | Val Loss: 0.4123 Acc: 0.7940
+Epoch 02/10 | Train Loss: 0.3139 Acc: 0.8679 | Val Loss: 0.3025 Acc: 0.8708
+Epoch 03/10 | Train Loss: 0.2621 Acc: 0.8943 | Val Loss: 0.2703 Acc: 0.8853
+Epoch 04/10 | Train Loss: 0.2306 Acc: 0.9109 | Val Loss: 0.2610 Acc: 0.8948
+Epoch 05/10 | Train Loss: 0.2186 Acc: 0.9124 | Val Loss: 0.2377 Acc: 0.9023
+Epoch 06/10 | Train Loss: 0.1968 Acc: 0.9220 | Val Loss: 0.2393 Acc: 0.8929
+Epoch 07/10 | Train Loss: 0.1957 Acc: 0.9217 | Val Loss: 0.1913 Acc: 0.9231
+Epoch 08/10 | Train Loss: 0.1694 Acc: 0.9353 | Val Loss: 0.1984 Acc: 0.9212
+Epoch 09/10 | Train Loss: 0.1539 Acc: 0.9395 | Val Loss: 0.1899 Acc: 0.9238
+Epoch 10/10 | Train Loss: 0.1419 Acc: 0.9463 | Val Loss: 0.1860 Acc: 0.9307

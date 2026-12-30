@@ -1,0 +1,5 @@
+--> 4 adet manuel görsel üzerinde Bounding Box destekli Grad-CAM analizi başlatılıyor...
+--> Manuel Analiz 1 kaydedildi: resnet50_manuel_bbox_analiz_1.png | Tahmin: fractured (Olasılık: 80.62%)
+--> Manuel Analiz 2 kaydedildi: resnet50_manuel_bbox_analiz_2.png | Tahmin: fractured (Olasılık: 99.93%)
+--> Manuel Analiz 3 kaydedildi: resnet50_manuel_bbox_analiz_3.png | Tahmin: not fractured (Olasılık: 99.69%)
+--> Manuel Analiz 4 kaydedildi: resnet50_manuel_bbox_analiz_4.png | Tahmin: not fractured (Olasılık: 98.84%)

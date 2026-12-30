@@ -1,0 +1,5 @@
+
+======================  SONUÇ TABLOSU ======================
+     Model  Accuracy  Precision   Recall  F1-Score  ROC-AUC
+Simple CNN  0.848237   0.853755 0.832905  0.843201 0.927946
+ ResNet-50  0.923804   0.906057 0.942159  0.923756 0.979995
